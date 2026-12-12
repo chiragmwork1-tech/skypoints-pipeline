@@ -1,0 +1,26 @@
+[project]
+name = "skypoints-etl-pipeline"
+version = "0.1.0"
+description = "Incremental, idempotent Snowflake ETL pipeline for SkyPoints member & redemption feeds"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "python-dotenv>=1.0.1",
+    "snowflake-connector-python>=3.12.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.3",
+    "ruff>=0.7.2",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
