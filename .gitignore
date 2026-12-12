@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.env
+*.pem
+*.p8
+*.log
+tmp_chunks/
+.DS_Store
